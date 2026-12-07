@@ -66,6 +66,10 @@ paths:
         - $ref: '#/components/parameters/limit'
         - $ref: '#/components/parameters/fromDateTime'
         - $ref: '#/components/parameters/toDateTime'
+        - $ref: '#/components/parameters/fromIntroducedDate'
+        - $ref: '#/components/parameters/toIntroducedDate'
+        - $ref: '#/components/parameters/introducedDate'
+        - $ref: '#/components/parameters/policyArea'
 
       responses:
         '200':
@@ -101,6 +105,10 @@ paths:
         - $ref: '#/components/parameters/limit'
         - $ref: '#/components/parameters/fromDateTime'
         - $ref: '#/components/parameters/toDateTime'
+        - $ref: '#/components/parameters/fromIntroducedDate'
+        - $ref: '#/components/parameters/toIntroducedDate'
+        - $ref: '#/components/parameters/introducedDate'
+        - $ref: '#/components/parameters/policyArea'
 
       responses:
         '200':
@@ -129,6 +137,10 @@ paths:
         - $ref: '#/components/parameters/limit'
         - $ref: '#/components/parameters/fromDateTime'
         - $ref: '#/components/parameters/toDateTime'
+        - $ref: '#/components/parameters/fromIntroducedDate'
+        - $ref: '#/components/parameters/toIntroducedDate'
+        - $ref: '#/components/parameters/introducedDate'
+        - $ref: '#/components/parameters/policyArea'
       responses:
         '200':
           description: Successful operation
@@ -6073,6 +6085,33 @@ components:
       required: false
       schema:
         type: "string"
+    fromIntroducedDate:
+      name: "fromIntroducedDate"
+      in: "query"
+      description: "The starting date to filter by introduced date. Use format: YYYY-MM-DD"
+      required: false
+      schema:
+        type: "string"
+        format: "date"
+        example: "2025-01-03"
+    toIntroducedDate:
+      name: "toIntroducedDate"
+      in: "query"
+      description: "The ending date to filter by introduced date. Use format: YYYY-MM-DD"
+      required: false
+      schema:
+        type: "string"
+        format: "date"
+        example: "2025-01-03"
+    introducedDate:
+      name: "introducedDate"
+      in: "query"
+      description: "The introduced date all bills in the response should match. Use format: YYYY-MM-DD"
+      required: false
+      schema:
+        type: "string"
+        format: "date"
+        example: "2025-01-03"
     sort:
       name: "sort"
       in: "query"
@@ -6080,6 +6119,13 @@ components:
       required: false
       schema:
         type: "string"
+    policyArea:
+      name: "policyArea"
+      in: "query"
+      description: "Filter bill list endpoints on their assigned policy area. Valid arguments are at https://www.congress.gov/help/field-values/policy-area."
+      required: false
+      schema:
+        type: string
     congress:
       name: congress
       in: path
