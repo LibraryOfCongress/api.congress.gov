@@ -2588,6 +2588,62 @@
         }
       }
     },
+    "/committee/{congress}/{chamber}/{committeeCode}/bills": {
+      "get": {
+        "operationId": "getCommitteeBillsByCongress",
+        "tags": [
+          "committee"
+        ],
+        "summary": "Returns the list of legislation associated with the specified congressional committee filtered by the specified Congress.",
+        "description": "Returns the list of legislation associated with the specified congressional committee filtered by the specified Congress.",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/congress"
+          },
+          {
+            "$ref": "#/components/parameters/chamber"
+          },
+          {
+            "$ref": "#/components/parameters/committeeCode"
+          },
+          {
+            "$ref": "#/components/parameters/format"
+          },
+          {
+            "$ref": "#/components/parameters/offset"
+          },
+          {
+            "$ref": "#/components/parameters/limit"
+          },
+          {
+            "$ref": "#/components/parameters/fromDateTime"
+          },
+          {
+            "$ref": "#/components/parameters/toDateTime"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful operation",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommitteeBills"
+                }
+              },
+              "application/xml": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommitteeBills"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid status value"
+          }
+        }
+      }
+    },
     "/committee/{chamber}/{committeeCode}/reports": {
       "get": {
         "operationId": "getCommitteeReportsByCommittee",
@@ -2597,6 +2653,62 @@
         "summary": "Returns the list of committee reports associated with a specified congressional committee.",
         "description": "Returns the list of committee reports associated with a specified congressional committee.",
         "parameters": [
+          {
+            "$ref": "#/components/parameters/chamber"
+          },
+          {
+            "$ref": "#/components/parameters/committeeCode"
+          },
+          {
+            "$ref": "#/components/parameters/format"
+          },
+          {
+            "$ref": "#/components/parameters/offset"
+          },
+          {
+            "$ref": "#/components/parameters/limit"
+          },
+          {
+            "$ref": "#/components/parameters/fromDateTime"
+          },
+          {
+            "$ref": "#/components/parameters/toDateTime"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful operation",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommitteeReports"
+                }
+              },
+              "application/xml": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommitteeReports"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid status value"
+          }
+        }
+      }
+    },
+    "/committee/{congress}/{chamber}/{committeeCode}/reports": {
+      "get": {
+        "operationId": "getCommitteeReportsByCommitteeAndCongress",
+        "tags": [
+          "committee"
+        ],
+        "summary": "Returns the list of committee reports associated with a specified congressional committee filtered by Congress.",
+        "description": "Returns the list of committee reports associated with a specified congressional committee filtered by Congress.",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/congress"
+          },
           {
             "$ref": "#/components/parameters/chamber"
           },
@@ -2688,6 +2800,56 @@
         }
       }
     },
+    "/committee/{congress}/{chamber}/{committeeCode}/nominations": {
+      "get": {
+        "operationId": "getCommitteeNominationsByCongress",
+        "tags": [
+          "committee"
+        ],
+        "summary": "Returns the list of nominations associated with a specified congressional committee filtered by Congress.",
+        "description": "Returns the list of nominations associated with a specified congressional committee filtered by Congress.",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/congress"
+          },
+          {
+            "$ref": "#/components/parameters/chamber"
+          },
+          {
+            "$ref": "#/components/parameters/committeeCode"
+          },
+          {
+            "$ref": "#/components/parameters/format"
+          },
+          {
+            "$ref": "#/components/parameters/offset"
+          },
+          {
+            "$ref": "#/components/parameters/limit"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful operation",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommitteeNominations"
+                }
+              },
+              "application/xml": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommitteeNominations"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid status value"
+          }
+        }
+      }
+    },
     "/committee/{chamber}/{committeeCode}/house-communication": {
       "get": {
         "operationId": "getCommitteeHouseCommunications",
@@ -2735,6 +2897,56 @@
         }
       }
     },
+    "/committee/{congress}/{chamber}/{committeeCode}/house-communication": {
+      "get": {
+        "operationId": "getCommitteeHouseCommunicationsByCongress",
+        "tags": [
+          "committee"
+        ],
+        "summary": "Returns the list of House communications associated with a specified congressional committee filtered by Congress.",
+        "description": "Returns the list of House communications associated with a specified congressional committee filtered by Congress.",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/congress"
+          },
+          {
+            "$ref": "#/components/parameters/housechamber"
+          },
+          {
+            "$ref": "#/components/parameters/committeeCode"
+          },
+          {
+            "$ref": "#/components/parameters/format"
+          },
+          {
+            "$ref": "#/components/parameters/offset"
+          },
+          {
+            "$ref": "#/components/parameters/limit"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful operation",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommitteeHouseCommunication"
+                }
+              },
+              "application/xml": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommitteeHouseCommunication"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid status value"
+          }
+        }
+      }
+    },
     "/committee/{chamber}/{committeeCode}/senate-communication": {
       "get": {
         "operationId": "getCommitteeSenateCommunications",
@@ -2744,6 +2956,56 @@
         "summary": "Returns the list of Senate communications associated with a specified congressional committee.",
         "description": "Returns the list of Senate communications associated with a specified congressional committee.",
         "parameters": [
+          {
+            "$ref": "#/components/parameters/senatechamber"
+          },
+          {
+            "$ref": "#/components/parameters/committeeCode"
+          },
+          {
+            "$ref": "#/components/parameters/format"
+          },
+          {
+            "$ref": "#/components/parameters/offset"
+          },
+          {
+            "$ref": "#/components/parameters/limit"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful operation",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommitteeSenateCommunication"
+                }
+              },
+              "application/xml": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommitteeSenateCommunication"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid status value"
+          }
+        }
+      }
+    },
+    "/committee/{congress}/{chamber}/{committeeCode}/senate-communication": {
+      "get": {
+        "operationId": "getCommitteeSenateCommunicationsByCongress",
+        "tags": [
+          "committee"
+        ],
+        "summary": "Returns the list of Senate communications associated with a specified congressional committee filtered by Congress.",
+        "description": "Returns the list of Senate communications associated with a specified congressional committee filtered by Congress.",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/congress"
+          },
           {
             "$ref": "#/components/parameters/senatechamber"
           },
