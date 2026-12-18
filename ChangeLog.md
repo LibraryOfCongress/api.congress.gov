@@ -2,7 +2,10 @@ This change log will contain information on updates to the Congress.gov API, the
 # UPCOMING December 2026, Part 2 | [Milestone](https://github.com/LibraryOfCongress/api.congress.gov/milestone/68)
 ## Change #1
 ### Impacted endpoints: `/nomination`, `/nomination/{congress}`
-This change will allow sorting nomination list endpoints on received date and latest action date. New valid arguments to the `sort` query parameter are `receivedDate+asc`, `receivedDate+desc`, `latestActionDate+asc`, `latestActionDate+desc`. Related issue [#501](https://github.com/LibraryOfCongress/api.congress.gov/issues/501).
+This change allows sorting nomination list endpoints on received date and latest action date. New valid arguments to the `sort` query parameter are `receivedDate+asc`, `receivedDate+desc`, `latestActionDate+asc`, `latestActionDate+desc`. Related issue [#501](https://github.com/LibraryOfCongress/api.congress.gov/issues/501).
+## Change #2
+### `/committee/{congress}/{chamber}/{committeeCode}/bills`, `/committee/{congress}/{chamber}/{committeeCode}/reports`, `/committee/{congress}/{chamber}/{committeeCode}/nominations`, `/committee/{congress}/{chamber}/{committeeCode}/house-communication`, `/committee/{congress}/{chamber}/{committeeCode}/senate-communication`
+This change allows filtering committee data by Congress via the `{congress}` path param on the above routes. OpenAPI spec updated via [this commit](https://github.com/LibraryOfCongress/api.congress.gov/commit/8ea03391878a16b1d90ab9c4d9578dbeee520209#diff-dc3a20bd74b78306befbd6f12a59ef6a591d9d9dcfb0f4156c521f9e6e873299).
 # Completed December 2026, Part 1 | [Milestone](https://github.com/LibraryOfCongress/api.congress.gov/milestone/67)
 ## Change #1
 ### Impacted endpoints: `/bill`, `/bill/{congress}`, `/bill/{congress}/{billType}`
