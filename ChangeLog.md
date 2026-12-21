@@ -1,5 +1,5 @@
 This change log will contain information on updates to the Congress.gov API, the impacted endpoints, and the expected production release date. Changes not yet in production will be prefaced by UPCOMING. Once in production, that preface will be changed to COMPLETED. Milestones are also used to tag issues in this repository with expected production release date information.
-# UPCOMING December 2026, Part 2 | [Milestone](https://github.com/LibraryOfCongress/api.congress.gov/milestone/68)
+# December 2026, Part 2 | [Milestone](https://github.com/LibraryOfCongress/api.congress.gov/milestone/68)
 ## Change #1
 ### Impacted endpoints: `/nomination`, `/nomination/{congress}`
 This change allows sorting nomination list endpoints on received date and latest action date. New valid arguments to the `sort` query parameter are `receivedDate+asc`, `receivedDate+desc`, `latestActionDate+asc`, `latestActionDate+desc`. Related issue [#501](https://github.com/LibraryOfCongress/api.congress.gov/issues/501).
