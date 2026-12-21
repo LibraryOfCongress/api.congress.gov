@@ -4466,8 +4466,8 @@
         "tags": [
           "house-communication"
         ],
-        "summary": "Returns a list of House communications filtered by the specified congress and communication type..",
-        "description": "Returns a list of House communications filtered by the specified congress and communication type.",
+        "summary": "Returns detailed information about a House communication specified by Congress, communication type, and communication number.",
+        "description": "Returns detailed information about a House communication specified by Congress, communication type, and communication number.",
         "parameters": [
           {
             "$ref": "#/components/parameters/congress"
@@ -4765,8 +4765,8 @@
         "tags": [
           "senate-communication"
         ],
-        "summary": "Returns a list of Senate communications filtered by the specified congress and communication type..",
-        "description": "Returns a list of Senate communications filtered by the specified congress and communication type.",
+        "summary": "Returns detailed information about a Senate communication specified by Congress, communication type, and communication number.",
+        "description": "Returns detailed information about a Senate communication specified by Congress, communication type, and communication number.",
         "parameters": [
           {
             "$ref": "#/components/parameters/congress"
@@ -8241,7 +8241,20 @@
           },
           "type": {
             "type": "string",
-            "example": "Hearing"
+            "description": "Possible values for House meetings are \"Meeting\", \"Hearing\", and \"Markup\". Possible values for Senate meetings are \"Closed Business Meeting\", \"Closed Hearing\", \"Closed Markup Session\", \"Meeting\", \"Open Business Meeting\", \"Open Hearing\", \"Open Markup Session\". \"Joint Open Hearing\" is a possible value when the `{chamber}` path param is `joint`; the first instance of this is event ID 338180. Expanded values for Senate and joint meeting types went into production on April 13, 2026, beginning with event ID 338160. There is one Senate event ID prior to that with a new value: 337959.",
+            "example": "Hearing",
+            "enum": [
+              "Closed Business Meeting",
+              "Closed Hearing",
+              "Closed Markup Session",
+              "Hearing",
+              "Joint Open Hearing",
+              "Markup",
+              "Meeting",
+              "Open Business Meeting",
+              "Open Hearing",
+              "Open Markup Session"
+            ]
           },
           "updateDate": {
             "type": "string",
