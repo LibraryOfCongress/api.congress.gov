@@ -2373,8 +2373,8 @@ paths:
       operationId: getHouseCommunicationsByCongressTypeAndNumber
       tags:
         - house-communication
-      summary: Returns a list of House communications filtered by the specified congress and communication type..
-      description: Returns a list of House communications filtered by the specified congress and communication type.
+      summary: Returns detailed information about a House communication specified by Congress, communication type, and communication number.
+      description: Returns detailed information about a House communication specified by Congress, communication type, and communication number.
       parameters:
         - $ref: '#/components/parameters/congress'
         - $ref: '#/components/parameters/communicationType'
@@ -2540,8 +2540,8 @@ paths:
       operationId: getSenateCommunicationByCongressTypeAndNumber
       tags:
         - senate-communication
-      summary: Returns a list of Senate communications filtered by the specified congress and communication type..
-      description: Returns a list of Senate communications filtered by the specified congress and communication type.
+      summary: Returns detailed information about a Senate communication specified by Congress, communication type, and communication number.
+      description: Returns detailed information about a Senate communication specified by Congress, communication type, and communication number.
       parameters:
         - $ref: '#/components/parameters/congress'
         - $ref: '#/components/parameters/senateCommunicationType'
