@@ -4890,7 +4890,7 @@ components:
           example: "Legislative hearing on: •\tH.R. 1246 (Rep. Hageman), To authorize leases of up to 99 years for land held in trust for federally recognized Indian tribes; and\r\n•\tH.R. 1532 (Rep. Hageman), To authorize any Indian Tribe to lease, sell, convey, warrant, or otherwise transfer real property to which that Indian Tribe holds fee title without the consent of the Federal Government, and for other purposes."
         type:
           type: string
-          description: 'Possible values for House meetings are "Meeting", "Hearing", and "Markup". Possible values for Senate meetings are "Closed Business Meeting", "Closed Hearing", "Closed Markup Session", "Joint Open Hearing", "Meeting", "Open Business Meeting", "Open Hearing", "Open Markup Session". Expanded values for Senate meeting types went into production on April 13, 2026, beginning with event ID 338160. There is one event ID prior to that with a new value: 337959.'
+          description: 'Possible values for House meetings are "Meeting", "Hearing", and "Markup". Possible values for Senate meetings are "Closed Business Meeting", "Closed Hearing", "Closed Markup Session", "Meeting", "Open Business Meeting", "Open Hearing", "Open Markup Session". "Joint Open Hearing" is a possible value when the `{chamber}` path param is `joint`; the first instance of this is event ID 338180. Expanded values for Senate and joint meeting types went into production on April 13, 2026, beginning with event ID 338160. There is one Senate event ID prior to that with a new value: 337959.'
           example: "Hearing"
           enum:
             - Closed Business Meeting
