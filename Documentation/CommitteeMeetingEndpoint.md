@@ -57,7 +57,7 @@ Parent container for a single committee meeting. A `<committeeMeeting>` element 
     - View the [field values list of Congresses](https://www.congress.gov/help/field-values/congresses) on Congress.gov. Read more [about Congresses](https://www.congress.gov/help/legislative-glossary#glossary_congress) on Congress.gov.
 - `<type>` (e.g., Hearing)
     - The type of meeting.
-    - Possible values for House meetings are "Meeting", "Hearing", and "Markup". Senate meetings are all tagged as a "Meeting".
+    - Possible values for House meetings are "Meeting", "Hearing", and "Markup". Possible values for Senate meetings are "Closed Business Meeting", "Closed Hearing", "Closed Markup Session", "Joint Open Hearing", "Meeting", "Open Business Meeting", "Open Hearing", "Open Markup Session". Expanded values for Senate meeting types went into production on April 13, 2026, beginning with event ID 338160. There is one event ID prior to that with a new value: 337959.
 - `<title>` (e.g., Legislative hearing on: •H.R. 1246 (Rep. Hageman), To authorize leases of up to 99 years for land held in trust for federally recognized Indian tribes; and•H.R. 1532 (Rep. Hageman), To authorize any Indian Tribe to lease, sell, convey, warrant, or otherwise transfer real property to which that Indian Tribe holds fee title without the consent of the Federal Government, and for other purposes.)
     - The title of the meeting.
 - `<meetingStatus>` (e.g., Scheduled)
