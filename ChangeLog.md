@@ -3,6 +3,9 @@ This change log will contain information on updates to the Congress.gov API, the
 ## Change #1
 ### Impacted endpoints: `/bill`, `/bill/{congress}`, `/bill/{congress}/{billType}`
 This change allows sorting bill list endpoints on the `updateDateIncludingText` field. New valid arguments to the `sort` query parameter are `updateDateIncludingText+asc` and `updateDateIncludingText+desc`.
+## Change #2
+### Impacted endpoints: `/bill`, `/bill/{congress}`, `/bill/{congress}/{billType}`, `/law`, `/law/{congress}`, `/law/{congress}/{lawType}`
+This change includes a `legislationUrl` field in objects in bill and law list endpoint responses. See [#480](https://github.com/LibraryOfCongress/api.congress.gov/issues/480).
 # Completed December 2026, Part 2 | [Milestone](https://github.com/LibraryOfCongress/api.congress.gov/milestone/68)
 ## Change #1
 ### Impacted endpoints: `/nomination`, `/nomination/{congress}`
